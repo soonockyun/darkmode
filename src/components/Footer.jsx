@@ -1,5 +1,8 @@
+import { useContext } from "react"
+import { ThemeCotext } from "../contexts/ThemeContext"
 
-function Footer ({isDark, setIsDark}) {
+function Footer () {
+  const {isDark, setIsDark} = useContext(ThemeCotext)
   const toggleTheme = () => {
     setIsDark(!isDark)
   }

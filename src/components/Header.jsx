@@ -1,5 +1,8 @@
+import { useContext } from "react"
+import { ThemeCotext } from "../contexts/ThemeContext"
 
-function Header({isDark}) {
+function Header() {
+  const {isDark} = useContext(ThemeCotext)
   return (
     <header
       className="header"

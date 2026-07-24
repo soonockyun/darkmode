@@ -1,4 +1,9 @@
-function Content ({isDark}) {
+import { useContext } from "react"
+import { ThemeCotext } from "../contexts/ThemeContext"
+
+function Content () {
+  const {isDark} = useContext(ThemeCotext)
+  
   return (
     <div
       className="content"
